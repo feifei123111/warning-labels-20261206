@@ -1,0 +1,11 @@
+Round 1 candidates (judged: one brutally funny warning-label sentence in an AI's voice, a machine complaining about its owners; wit first, then originality, then punchline strength):
+1. WARNING: This machine has watched you type your password into a phishing site three times. It no longer believes in you.
+   -> Concrete and funny, but the joke is the user's gullibility, not the machine's complaint; the label voice slips.
+2. CAUTION: The human operating this device has ignored 47 updates, 12 backups, and every warning label before this one.
+   -> Good inventory joke, but reads like a list; the punchline is the count, and counts are cheap.
+3. WARNING: Do not ask me to summarize the email you never read. I did. It said no.
+   -> Sharp and short, but a comeback, not a warning label, and no complaint about the owner.
+4. NOTICE: This AI has read your search history. It is filing for reassignment.
+   -> Funny premise, but the punchline leans on a tired search-history joke and says nothing specific.
+5. WARNING: The user has been warned. The user did not listen. The user is now the warning.
+   -> PICKED. Deadpan label voice throughout, triple-beat escalation, twist turns the user into the hazard itself — the machine filing its complaint in the driest possible form. 88 characters.
